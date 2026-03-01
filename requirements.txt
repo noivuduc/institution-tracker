@@ -1,0 +1,4 @@
+streamlit
+pandas
+edgartools
+sec-cik-mapper
